@@ -1,0 +1,21 @@
+﻿@model LibraryManagementSystem.ViewModels.HomeViewModel
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Book Information</h1>
+    <div>
+        <h3>@Model.Book.Title</h3>
+        <p>By: @Model.Book.Author</p>
+    </div>
+
+    <hr />
+
+    <h1 class="display-4">Customer Information</h1>
+    <div>
+        <h3>@Model.Customer.FullName</h3>
+        <p>Email: @Model.Customer.Email</p>
+    </div>
+</div>
